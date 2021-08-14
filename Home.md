@@ -12,6 +12,4 @@
 
 [93.解析消息ID](./93.解析消息ID)
 
-[95.已实现和尚未实现的功能](./95.已实现和尚未实现的功能)
-
 [开发计划](https://github.com/takayama-lily/oicq/projects/1)
